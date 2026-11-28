@@ -5,7 +5,18 @@
 
 [⬇️ English Version](#ai-pdf-translator-tool-documentation)
 
+## المشكلة والحل بالأرقام | Problem & Solution in Numbers
+
+**المشكلة:** ترجمة ملفات PDF الطويلة يدويًا مكلفة وبطيئة، والأدوات الشهيرة بتكسر تنسيق الملف أو بتطلب اشتراك.
+
+**الحل:** ارفع الملف، واستلم الترجمة العربية نصًا (TXT) أو ملف Word (DOCX) جاهزًا للتحميل، مع إدارة تلقائية للجلسات ولوحة تحكم بسيطة. الترجمة عبر **Google Gemini AI** والنظام مبني بـ **Node.js/Express**.
+
+**Problem:** translating long PDF files by hand is slow and expensive, and popular tools break the layout or require a subscription.
+
+**Solution:** upload the PDF, get the Arabic translation as TXT or a ready Word (DOCX) file, with automatic session management and a simple dashboard. Translation runs on **Google Gemini AI**, backend built with **Node.js/Express**.
+
 ---
+
 
 ## ⚙️ المميزات
 - رفع ملفات PDF بأمان
@@ -177,4 +188,3 @@ npm run dev
 
 For questions or contributions, feel free to contact the project maintainer.
 ---
-
